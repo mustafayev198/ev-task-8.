@@ -1,0 +1,14 @@
+C:\Users\omarm\source\repos\ev taskı 8\ev taskı 8\bin\Debug\net10.0\ev taskı 8..exe
+C:\Users\omarm\source\repos\ev taskı 8\ev taskı 8\bin\Debug\net10.0\ev taskı 8..deps.json
+C:\Users\omarm\source\repos\ev taskı 8\ev taskı 8\bin\Debug\net10.0\ev taskı 8..runtimeconfig.json
+C:\Users\omarm\source\repos\ev taskı 8\ev taskı 8\bin\Debug\net10.0\ev taskı 8..dll
+C:\Users\omarm\source\repos\ev taskı 8\ev taskı 8\bin\Debug\net10.0\ev taskı 8..pdb
+C:\Users\omarm\source\repos\ev taskı 8\ev taskı 8\obj\Debug\net10.0\ev taskı 8..GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omarm\source\repos\ev taskı 8\ev taskı 8\obj\Debug\net10.0\ev taskı 8..AssemblyInfoInputs.cache
+C:\Users\omarm\source\repos\ev taskı 8\ev taskı 8\obj\Debug\net10.0\ev taskı 8..AssemblyInfo.cs
+C:\Users\omarm\source\repos\ev taskı 8\ev taskı 8\obj\Debug\net10.0\ev taskı 8..csproj.CoreCompileInputs.cache
+C:\Users\omarm\source\repos\ev taskı 8\ev taskı 8\obj\Debug\net10.0\ev taskı 8..dll
+C:\Users\omarm\source\repos\ev taskı 8\ev taskı 8\obj\Debug\net10.0\refint\ev taskı 8..dll
+C:\Users\omarm\source\repos\ev taskı 8\ev taskı 8\obj\Debug\net10.0\ev taskı 8..pdb
+C:\Users\omarm\source\repos\ev taskı 8\ev taskı 8\obj\Debug\net10.0\ev taskı 8..genruntimeconfig.cache
+C:\Users\omarm\source\repos\ev taskı 8\ev taskı 8\obj\Debug\net10.0\ref\ev taskı 8..dll
